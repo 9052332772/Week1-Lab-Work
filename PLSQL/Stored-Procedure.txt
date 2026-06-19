@@ -1,0 +1,6 @@
+PL/SQL Stored Procedure examples
+
+-- Example: simple stored procedure to insert data
+-- Example: stored procedure with OUT parameters
+
+(Replace this file with your stored-procedure outputs or examples.)
